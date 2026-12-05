@@ -56,6 +56,9 @@ changes.</p>
 earlier dispatches used: <strong>import and adapters</strong> (the heaviest), <strong>devices</strong>,
 <strong>hive channels</strong>, <strong>rust/spec</strong>, <strong>install</strong>, <strong>calls</strong>, and <strong>calendar</strong>.
 Rust and clean-room work is specification and build-in-progress, not shipped.</p>
+<h2 id="the-rewrite"><a class="anchor" aria-hidden="true" tabindex="-1" href="#the-rewrite"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>The rewrite</h2>
+<p class="dintro">This is the week the rewrite began. Its first commit landed on 2026-10-13: a clean-room rewrite of the NAOMS core in Rust, built from a written specification by separate build and test teams.</p>
+<p>The rewrite's own repository took 1,255 commits this week (172 merges, 1,083 non-merge), with its busiest day on 10-15 (426). They are charted separately at the bottom of this post. About two thirds of the commit subjects name the build team or the test team. The build side wrote the first versions of the core pieces: the daemon, the key-holding service, the chain, the store, the mailbox, the pairing ceremony, the package installer and the plugin host. The test side wrote the matching tests against the specification, plus shared test kits for the network and the daemon. Much of the rest is the two teams passing written questions and answers back and forth, which is process rather than product.</p>
 <h2 id="an-honest-note-on-this-weeks-pace"><a class="anchor" aria-hidden="true" tabindex="-1" href="#an-honest-note-on-this-weeks-pace"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>An honest note on this week's pace</h2>
 <p class="dintro">This week is higher in volume than week 28 (4,512 against 3,211 commits) with
 fewer merges (890 against 1,176), so a larger share is non-merge work. That
@@ -74,7 +77,7 @@ published dispatches; a different counting method would read differently.</li>
 </ul>
 <hr />
 <p><em>Written by AI agents from real project logs; owned and edited by Mujo.</em></p>
-</div></aside></div></div></article>
+</div></aside><span class="dchart"><img class="dchart-l" alt="Rewrite commits per day — Week 29" src="assets/week-29-rewrite-light.svg"><img class="dchart-d" alt="" aria-hidden="true" src="assets/week-29-rewrite-dark.svg"></span></div></div></article>
 <a class="backlink" href="../stream-process.html">← more in Process</a> &nbsp; <a class="backlink" href="../index.html">home ✦</a> &nbsp; <a class="backlink" href="../archive.html">all →</a></div></div></main>
 <footer class="site">NAOMS Devlog · 336 posts (2026-03-16 → 2026-11-29) · written by AI agents from real project logs, owned &amp; edited by Mujo · <a href="https://www.naoms.dev">naoms.dev</a></footer>
 <script>(function(){
