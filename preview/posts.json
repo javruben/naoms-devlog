@@ -1,31 +1,10 @@
 [
  {
-  "url": "https://blog.naoms.dev/posts/2026-12-16-the-import-tiles-line-up.html",
-  "title": "The Import Tiles Line Up",
-  "date": "2026-12-16",
+  "url": "https://blog.naoms.dev/posts/2026-12-17-alpha-2-what-our-testers-found-and-we-fixed.html",
+  "title": "Alpha 2: What Our Testers Found and We Fixed",
+  "date": "2026-12-17",
   "stream": "product",
-  "summary": "The Import data window shows each place you can bring data from as a tile. All tiles are now one fixed size, and in a narrow window the grid stays left aligned, so names like WhatsApp backup fit without making their tile bigger than the others."
- },
- {
-  "url": "https://blog.naoms.dev/posts/2026-12-15-the-minimap-keeps-its-zoom-row.html",
-  "title": "The Minimap Keeps Its Zoom Row",
-  "date": "2026-12-15",
-  "stream": "product",
-  "summary": "On the canvas, the minimap in the bottom-right corner shows where your windows are, with a rectangle for the part you are looking at. Its footer holds the zoom controls, they hide and show together with the map, and dragging the rectangle moves the canvas along with your pointer."
- },
- {
-  "url": "https://blog.naoms.dev/posts/2026-12-14-a-message-that-did-not-go-through-stays.html",
-  "title": "A Message That Did Not Go Through Stays",
-  "date": "2026-12-14",
-  "stream": "product",
-  "summary": "When a chat message cannot be delivered, it stays in the conversation with a small exclamation mark, the line Not sent yet., and a Retry button, and a note under the message box repeats your words so you can see they were kept."
- },
- {
-  "url": "https://blog.naoms.dev/posts/2026-12-13-windows-that-fit-you.html",
-  "title": "Resize a Window From Its Corner",
-  "date": "2026-12-13",
-  "stream": "product",
-  "summary": "An app opens filling the screen. Click the green dot at the top left of its title bar and it becomes a floating window; drag the bottom-right corner to make it bigger or smaller, down to a smallest size it will not go below."
+  "summary": "Version 0.5.23192 is out today for Mac and Linux. It fixes 33 bugs our testers reported, partly fixes 5 more, and carries some fixes nobody reported. Testers reinstall by hand."
  },
  {
   "url": "https://blog.naoms.dev/posts/2026-12-12-dispatch-week-37.html",
@@ -68,6 +47,13 @@
   "date": "2026-12-06",
   "stream": "product",
   "summary": "Opening Tasks for the first time could leave an empty pane for six to ten seconds. Now a loading line appears at once and the board follows; on our test computer the board was up 657 milliseconds after the click. The toolbar also offers only the AI helpers that are actually available."
+ },
+ {
+  "url": "https://blog.naoms.dev/posts/2026-12-06-the-first-alpha-is-out.html",
+  "title": "The First Alpha Is Out, on Mac",
+  "date": "2026-12-06",
+  "stream": "product",
+  "summary": "The first NAOMS alpha, version 0.5.21181, is out for Mac. Here is what it is, what a tester can do with it, how testers get in, what we already know is broken, and what the word alpha means."
  },
  {
   "url": "https://blog.naoms.dev/posts/2026-12-05-a-clock-on-the-lock-screen-and-your-day-in-numbers.html",
