@@ -7,6 +7,13 @@
   "summary": "The Import data window shows each place you can bring data from as a tile. All tiles are now one fixed size, and in a narrow window the grid stays left aligned, so names like WhatsApp backup fit without making their tile bigger than the others."
  },
  {
+  "url": "https://blog.naoms.dev/posts/2026-12-15-the-minimap-keeps-its-zoom-row.html",
+  "title": "The Minimap Keeps Its Zoom Row",
+  "date": "2026-12-15",
+  "stream": "product",
+  "summary": "On the canvas, the minimap in the bottom-right corner shows where your windows are, with a rectangle for the part you are looking at. Its footer holds the zoom controls, they hide and show together with the map, and dragging the rectangle moves the canvas along with your pointer."
+ },
+ {
   "url": "https://blog.naoms.dev/posts/2026-12-14-a-message-that-did-not-go-through-stays.html",
   "title": "A Message That Did Not Go Through Stays",
   "date": "2026-12-14",
