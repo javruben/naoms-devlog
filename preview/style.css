@@ -114,7 +114,7 @@ a.clearf{color:var(--accent);cursor:pointer}
 .fnone{color:var(--muted);padding:26px 2px;display:none}
 .weekhead{font-size:13px;color:var(--muted);font-weight:700;margin:20px 0 2px;letter-spacing:.02em}
 @media(max-width:840px){.layout{display:block}.content{max-width:880px;margin:0 auto}.navedge{display:block;width:100%;text-align:left;margin:0 0 14px;padding:11px 14px;background:var(--bg-1);border:1px solid var(--line);border-radius:10px;color:var(--ink-0);font:600 15px/1.3 "Iowan Old Style","Palatino Linotype",Georgia,serif;cursor:pointer}.navedge:hover{border-color:var(--accent)}.sidebar{display:none;position:static;max-height:none;top:auto;flex-basis:auto;margin:0 -9px 20px -9px;padding:0 9px 16px 9px;border-bottom:1px solid var(--line)}.sidebar.open{display:block}}
-/* Top header = the naoms.dev/new/ header, copied rule for rule (owner 2026-12-17
+/* Top header = the naoms.dev header (site root since 2026-12-17), copied rule for rule (owner 2026-12-17
    via marketing: "exactly like the website"). Scoped to header.nh so the site's
    global button/nav rules cannot leak into the blog; its tokens map 1:1 onto
    ours (--paper=--bg-0, --ink=--ink-0, --line, --clay=--accent, light and dark).
