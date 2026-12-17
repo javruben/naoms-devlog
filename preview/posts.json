@@ -14,6 +14,13 @@
   "summary": "When a chat message cannot be delivered, it stays in the conversation with a small exclamation mark, the line Not sent yet., and a Retry button, and a note under the message box repeats your words so you can see they were kept."
  },
  {
+  "url": "https://blog.naoms.dev/posts/2026-12-13-windows-that-fit-you.html",
+  "title": "Resize a Window From Its Corner",
+  "date": "2026-12-13",
+  "stream": "product",
+  "summary": "An app opens filling the screen. Click the green dot at the top left of its title bar and it becomes a floating window; drag the bottom-right corner to make it bigger or smaller, down to a smallest size it will not go below."
+ },
+ {
   "url": "https://blog.naoms.dev/posts/2026-12-12-dispatch-week-37.html",
   "title": "Week 37 — NAOMS Engineering Update",
   "date": "2026-12-12",
