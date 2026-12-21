@@ -1,5 +1,33 @@
 [
  {
+  "url": "https://blog.naoms.dev/posts/2026-12-21-developer-tools-stop-overclaiming.html",
+  "title": "The Developer Tools Stop Saying More Than Is True",
+  "date": "2026-12-21",
+  "stream": "product",
+  "summary": "Three small honesty fixes for people building NAOMS packages: naoms dev reports started only once the node answers as booted, naoms package install --local refuses by name and points to the supported road, a new package's own test proves the package loads, and a package whose manifest breaks is rejected with a named error instead of half loaded."
+ },
+ {
+  "url": "https://blog.naoms.dev/posts/2026-12-20-places-and-stories-in-photos.html",
+  "title": "Places and Stories Behave in Photos",
+  "date": "2026-12-20",
+  "stream": "product",
+  "summary": "In Photos, opening Places now draws once and shows Loading places until your real pins arrive. In the light theme the map is light with the pins visible, and a failed load shows a named alert instead of an empty map. Stories is its own item in the left rail and a story opens as a full page with the rail still showing."
+ },
+ {
+  "url": "https://blog.naoms.dev/posts/2026-12-19-dispatch-week-38.html",
+  "title": "Week 38 — NAOMS Engineering Update",
+  "date": "2026-12-19",
+  "stream": "process",
+  "summary": "Another very busy week on main: Photos gets a real full-size viewer, Vault opens straight on the card you click, imports say why they stopped, and four small fixes to windows, chat, the minimap and import tiles."
+ },
+ {
+  "url": "https://blog.naoms.dev/posts/2026-12-18-chat-says-why-your-ai-model-cannot-answer.html",
+  "title": "When Your AI Cannot Answer, Chat Now Says Why",
+  "date": "2026-12-18",
+  "stream": "product",
+  "summary": "Chat used to say 'No AI model is installed yet' even when you had set up a cloud model that simply could not answer right now. It now gives one true sentence for five causes, and when NAOMS is locked, the sentence is a link to the unlock screen. Turning on DeepSeek in the Models tab now asks for approval once instead of twice."
+ },
+ {
   "url": "https://blog.naoms.dev/posts/2026-12-17-alpha-2-what-our-testers-found-and-we-fixed.html",
   "title": "Alpha 2: What Our Testers Found and We Fixed",
   "date": "2026-12-17",
@@ -7,11 +35,46 @@
   "summary": "Version 0.5.23192 is out today for Mac and Linux. It fixes 33 bugs our testers reported. Testers reinstall by hand."
  },
  {
+  "url": "https://blog.naoms.dev/posts/2026-12-16-the-import-tiles-line-up.html",
+  "title": "The Import Tiles Line Up",
+  "date": "2026-12-16",
+  "stream": "product",
+  "summary": "The Import data window shows each place you can bring data from as a tile. All tiles are now one fixed size, and in a narrow window the grid stays left aligned, so names like WhatsApp backup fit without making their tile bigger than the others."
+ },
+ {
+  "url": "https://blog.naoms.dev/posts/2026-12-15-the-minimap-keeps-its-zoom-row.html",
+  "title": "The Minimap Keeps Its Zoom Row",
+  "date": "2026-12-15",
+  "stream": "product",
+  "summary": "On the canvas, the minimap in the bottom-right corner shows where your windows are, with a rectangle for the part you are looking at. Its footer holds the zoom controls, they hide and show together with the map, and dragging the rectangle moves the canvas along with your pointer."
+ },
+ {
+  "url": "https://blog.naoms.dev/posts/2026-12-14-a-message-that-did-not-go-through-stays.html",
+  "title": "A Message That Did Not Go Through Stays",
+  "date": "2026-12-14",
+  "stream": "product",
+  "summary": "When a chat message cannot be delivered, it stays in the conversation with a small exclamation mark, the line Not sent yet., and a Retry button, and a note under the message box repeats your words so you can see they were kept."
+ },
+ {
+  "url": "https://blog.naoms.dev/posts/2026-12-13-windows-that-fit-you.html",
+  "title": "Resize a Window From Its Corner",
+  "date": "2026-12-13",
+  "stream": "product",
+  "summary": "An app opens filling the screen. Click the green dot at the top left of its title bar and it becomes a floating window; drag the bottom-right corner to make it bigger or smaller, down to a smallest size it will not go below."
+ },
+ {
   "url": "https://blog.naoms.dev/posts/2026-12-12-dispatch-week-37.html",
   "title": "Week 37 — NAOMS Engineering Update",
   "date": "2026-12-12",
   "stream": "process",
   "summary": "The busiest week yet on main: the apps learned to fit a phone, Devices shows what each of your computers is doing, and a new list shows every hive you belong to."
+ },
+ {
+  "url": "https://blog.naoms.dev/posts/2026-12-11-every-hive-you-belong-to-in-one-list.html",
+  "title": "Every Hive You Belong To, in One List",
+  "date": "2026-12-11",
+  "stream": "product",
+  "summary": "NAOMS now has a Hives app: one list of every hive you belong to, reached from All my hives in the hive switcher or from its tile. Each row shows the member count and your role, and leaving a hive raises an approval first."
  },
  {
   "url": "https://blog.naoms.dev/posts/2026-12-10-see-what-each-of-your-computers-is-doing.html",
@@ -77,6 +140,13 @@
   "summary": "The Import data app can now bring the notebooks you pick on a reMarkable tablet into Notes, one note per page. Import is read-only. Typed text arrives as text. Handwriting is read on your own computer when a reading model is present; otherwise the page says it was not read."
  },
  {
+  "url": "https://blog.naoms.dev/posts/2026-12-03-google-gemini-joins-your-models.html",
+  "title": "Google Gemini Joins the List of Models You Can Use",
+  "date": "2026-12-03",
+  "stream": "product",
+  "summary": "NAOMS can now talk to Google Gemini as one of the cloud models you choose from in the Models tab. You bring your own Google AI Studio key. A wrong key is recognised as a key problem, and nothing is sent to Gemini until you have given permission for cloud AI."
+ },
+ {
   "url": "https://blog.naoms.dev/posts/2026-12-02-the-channel-chat-on-your-left-edge.html",
   "title": "The Channel Chat on Your Left Edge",
   "date": "2026-12-02",
@@ -89,6 +159,13 @@
   "date": "2026-12-01",
   "stream": "product",
   "summary": "First run is now three screens: welcome, create your identity, and set up your private AI. When you press Continue on the last one, NAOMS opens with the Import data window."
+ },
+ {
+  "url": "https://blog.naoms.dev/posts/2026-11-30-joining-a-hive-no-longer-trips-over-itself.html",
+  "title": "Joining a Hive Stops Tripping Over Itself",
+  "date": "2026-11-30",
+  "stream": "product",
+  "summary": "Two refusals that could greet you in the first moments after accepting a hive invite are gone. A second accept now joins the join already under way, and a model install right after joining waits for the marketplace channel to finish syncing, then says 'still joining, try again' by name if it runs out of time."
  },
  {
   "url": "https://blog.naoms.dev/posts/2026-11-29-paste-a-secret-and-naoms-names-it.html",
@@ -320,6 +397,13 @@
   "date": "2026-11-04",
   "stream": "technology",
   "summary": "The earlier post explained what an R-Card is for. This one opens it up: what a card actually contains, how credentials attach and detach, how pseudonymous cards are derived, and how a card can carry the signing key a peer needs in order to trust you."
+ },
+ {
+  "url": "https://blog.naoms.dev/posts/2026-11-03-locking-the-app-does-not-close-your-ai-window.html",
+  "title": "Locking Your Vault No Longer Closes Your Pinned AI Window",
+  "date": "2026-11-03",
+  "stream": "product",
+  "summary": "When you lock NAOMS, every window on the canvas is taken down. Until now that also marked your pinned AI windows as closed by you, so they did not return. Now only a close you make yourself does that; a lock leaves the pinned window to come back after you unlock."
  },
  {
   "url": "https://blog.naoms.dev/posts/2026-11-02-sharing-something-without-handing-over-a-copy.html",
