@@ -21,6 +21,13 @@
   "summary": "Week 38 on main: windows you can resize, a window menu on the title bar, a zoom row under the minimap, import tiles of one size, and a Vault that opens on the card you click."
  },
  {
+  "url": "https://blog.naoms.dev/posts/2026-12-18-tokens-in-naoms-a-primer.html",
+  "title": "Tokens in NAOMS: A Primer",
+  "date": "2026-12-18",
+  "stream": "vision",
+  "summary": "A token is a kind of value that you or your hive defines. This primer covers the two personal kinds, time-credit and IOU, and the hive token that a hive mints by governance vote."
+ },
+ {
   "url": "https://blog.naoms.dev/posts/2026-12-17-alpha-2-what-our-testers-found-and-we-fixed.html",
   "title": "Alpha 2: What Our Testers Found and We Fixed",
   "date": "2026-12-17",
