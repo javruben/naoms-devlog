@@ -18,7 +18,7 @@
   "title": "Week 38 — NAOMS Engineering Update",
   "date": "2026-12-19",
   "stream": "process",
-  "summary": "Week 38 on main: windows you can resize, a window menu on the title bar, a zoom row under the minimap, import tiles of one size, and a Vault that opens on the card you click."
+  "summary": "A week of Photos and canvas polish: Photos opens full size and walks with the arrow keys, windows resize from a corner, Vault opens on the card you click, a message that did not go through stays, and imports say why they stopped."
  },
  {
   "url": "https://blog.naoms.dev/posts/2026-12-18-tokens-in-naoms-a-primer.html",
