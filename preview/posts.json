@@ -1,31 +1,10 @@
 [
  {
-  "url": "https://blog.naoms.dev/posts/2026-12-21-your-trips-on-the-timeline-and-the-globe.html",
-  "title": "Your Trips on the Timeline and the Globe",
-  "date": "2026-12-21",
-  "stream": "product",
-  "summary": "Import photos from a trip and NAOMS reads where and when each was taken. The timeline's places strip shows where you were. Click a place for a map, and zoom out for a globe."
- },
- {
-  "url": "https://blog.naoms.dev/posts/2026-12-20-hive-explorer-every-hive-in-one-place.html",
-  "title": "The Hives App: Every Hive in One Place",
-  "date": "2026-12-20",
-  "stream": "product",
-  "summary": "The Hives app lists every hive you belong to, with tabs for your hives, hives friends share, and invites, plus an overview sheet per hive and a search that runs on your own device."
- },
- {
   "url": "https://blog.naoms.dev/posts/2026-12-19-dispatch-week-38.html",
   "title": "Week 38 — NAOMS Engineering Update",
   "date": "2026-12-19",
   "stream": "process",
   "summary": "A week of Photos and canvas polish: Photos opens full size and walks with the arrow keys, windows resize from a corner, Vault opens on the card you click, a message that did not go through stays, and imports say why they stopped."
- },
- {
-  "url": "https://blog.naoms.dev/posts/2026-12-18-tokens-in-naoms-a-primer.html",
-  "title": "Tokens in NAOMS: A Primer",
-  "date": "2026-12-18",
-  "stream": "vision",
-  "summary": "A token is a kind of value that you or your hive defines. This primer covers the two personal kinds, time-credit and IOU, and the hive token that a hive mints by governance vote."
  },
  {
   "url": "https://blog.naoms.dev/posts/2026-12-17-alpha-2-what-our-testers-found-and-we-fixed.html",
@@ -138,13 +117,6 @@
   "date": "2026-12-01",
   "stream": "product",
   "summary": "First run is now three screens: welcome, create your identity, and set up your private AI. When you press Continue on the last one, NAOMS opens with the Import data window."
- },
- {
-  "url": "https://blog.naoms.dev/posts/2026-11-30-joining-a-hive-and-how-stewardship-works.html",
-  "title": "Joining a Hive, and How Stewardship Works",
-  "date": "2026-11-30",
-  "stream": "vision",
-  "summary": "A plain primer on hives: what you get when you join one, what members and stewards are, how stewards are chosen, and how a member takes part in decisions."
  },
  {
   "url": "https://blog.naoms.dev/posts/2026-11-29-paste-a-secret-and-naoms-names-it.html",
