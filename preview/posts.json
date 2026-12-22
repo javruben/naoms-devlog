@@ -1,5 +1,19 @@
 [
  {
+  "url": "https://blog.naoms.dev/posts/2026-12-21-your-trips-on-the-timeline-and-the-globe.html",
+  "title": "Your Trips on the Timeline and the Globe",
+  "date": "2026-12-21",
+  "stream": "product",
+  "summary": "Import photos from a trip and NAOMS reads where and when each was taken. The timeline's places strip shows where you were. Click a place for a map, and zoom out for a globe."
+ },
+ {
+  "url": "https://blog.naoms.dev/posts/2026-12-20-hive-explorer-every-hive-in-one-place.html",
+  "title": "The Hives App: Every Hive in One Place",
+  "date": "2026-12-20",
+  "stream": "product",
+  "summary": "The Hives app lists every hive you belong to, with tabs for your hives, hives friends share, and invites, plus an overview sheet per hive and a search that runs on your own device."
+ },
+ {
   "url": "https://blog.naoms.dev/posts/2026-12-19-dispatch-week-38.html",
   "title": "Week 38 — NAOMS Engineering Update",
   "date": "2026-12-19",
@@ -12,6 +26,13 @@
   "date": "2026-12-17",
   "stream": "product",
   "summary": "Version 0.5.23192 is out today for Mac and Linux. It fixes 33 bugs our testers reported. Testers reinstall by hand."
+ },
+ {
+  "url": "https://blog.naoms.dev/posts/2026-12-16-tutorial-permissions-in-a-hive.html",
+  "title": "Permissions in a Hive: Roles, Credentials and Governance",
+  "date": "2026-12-16",
+  "stream": "product",
+  "summary": "A step-by-step walk through a hive's settings: see who holds which role, grant a credential, confirm or revoke it, and change how the group decides."
  },
  {
   "url": "https://blog.naoms.dev/posts/2026-12-12-dispatch-week-37.html",
@@ -98,11 +119,18 @@
   "summary": "First run is now three screens: welcome, create your identity, and set up your private AI. When you press Continue on the last one, NAOMS opens with the Import data window."
  },
  {
+  "url": "https://blog.naoms.dev/posts/2026-11-30-joining-a-hive-and-how-stewardship-works.html",
+  "title": "Joining a Hive, and How Stewardship Works",
+  "date": "2026-11-30",
+  "stream": "vision",
+  "summary": "A plain primer on hives: what you get when you join one, what members and stewards are, how stewards are chosen, and how a member takes part in decisions."
+ },
+ {
   "url": "https://blog.naoms.dev/posts/2026-11-29-paste-a-secret-and-naoms-names-it.html",
-  "title": "Paste a Secret, and NAOMS Names It",
+  "title": "Paste a Secret and NAOMS Names It",
   "date": "2026-11-29",
   "stream": "product",
-  "summary": "Press + on the canvas, choose New secret, and paste. The window grows a second column that names what you pasted (a card, a GitHub token, a bank account) and shows it as a card you can correct before saving. The guess is made on your own device by plain checks such as the card-number checksum, with no network call and no AI model. A near-miss is never dressed up as a match, nothing recognised means no guess at all, and the secret goes straight to the encrypted vault, never into a note that search could find."
+  "summary": "In the New secret window you paste or type a secret. NAOMS detects what it is, names it, lays out its fields, and you save it to your vault."
  },
  {
   "url": "https://blog.naoms.dev/posts/2026-11-28-dispatch-week-35.html",
