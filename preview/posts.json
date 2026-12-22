@@ -35,6 +35,13 @@
   "summary": "A step-by-step walk through a hive's settings: see who holds which role, grant a credential, confirm or revoke it, and change how the group decides."
  },
  {
+  "url": "https://blog.naoms.dev/posts/2026-12-13-four-small-things-on-the-canvas.html",
+  "title": "Four Small Things on the Canvas",
+  "date": "2026-12-13",
+  "stream": "product",
+  "summary": "Four everyday controls in one place: the green dot and corner grip on a window, the Retry button on a message that did not send, the zoom row under the minimap, and the equal-size tiles in Import data."
+ },
+ {
   "url": "https://blog.naoms.dev/posts/2026-12-12-dispatch-week-37.html",
   "title": "Week 37 — NAOMS Engineering Update",
   "date": "2026-12-12",
