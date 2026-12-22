@@ -119,6 +119,13 @@
   "summary": "The Import data app can now bring the notebooks you pick on a reMarkable tablet into Notes, one note per page. Import is read-only. Typed text arrives as text. Handwriting is read on your own computer when a reading model is present; otherwise the page says it was not read."
  },
  {
+  "url": "https://blog.naoms.dev/posts/2026-12-03-choose-where-your-ai-runs-and-add-gemini.html",
+  "title": "Choose Where Your AI Runs, and Add Google Gemini",
+  "date": "2026-12-03",
+  "stream": "product",
+  "summary": "In Configuration, under Models, you decide whether NAOMS does its AI work on your own devices, in the cloud, or both. You can also add Google Gemini with your own API key."
+ },
+ {
   "url": "https://blog.naoms.dev/posts/2026-12-02-the-channel-chat-on-your-left-edge.html",
   "title": "The Channel Chat on Your Left Edge",
   "date": "2026-12-02",
