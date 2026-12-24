@@ -1,0 +1,173 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<script>(function(){try{var t=localStorage.getItem('naoms-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<title>What Got Fixed in Alpha 3 — NAOMS Devlog</title><link rel="stylesheet" href="../style.css"></head><body>
+<header class="nh"><div class="w"><a class="mark" href="https://naoms.dev/">NA<span>O</span>MS</a><nav><a href="https://naoms.dev/features/">Features</a><a href="https://naoms.dev/developers/">Developers</a><a href="https://naoms.dev/architecture/">Architecture</a><a href="https://naoms.dev/ecosystem/">Ecosystem</a><a href="https://naoms.dev/regeneration/">Regeneration</a><a href="https://blog.naoms.dev/" aria-current="page">Blog</a><a href="https://builds.naoms.dev/">Builds</a></nav><button id="tg" type="button">Dark</button><button id="mb" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></header><main><div class="layout"><button type="button" class="navedge" id="blognavtoggle" aria-controls="blognav" aria-expanded="false">Browse the blog ▾</button><aside class="sidebar" id="blognav"><div class="snav"><h4>Browse</h4><a href="../index.html">All posts</a><a href="../weekly.html">Weekly Updates</a><a href="../about.html">About</a></div>
+<div class="snav"><h4>Streams</h4><a class="facet" data-ft="stream" data-fv="vision" data-label="Vision" href="../index.html#stream=vision"><span class="sdot" style="background:var(--accent-warm)"></span>Vision<span class="n">50</span></a><a class="facet" data-ft="stream" data-fv="product" data-label="Product" href="../index.html#stream=product"><span class="sdot" style="background:var(--ok)"></span>Product<span class="n">118</span></a><a class="facet" data-ft="stream" data-fv="technology" data-label="Technology" href="../index.html#stream=technology"><span class="sdot" style="background:var(--accent)"></span>Technology<span class="n">117</span></a><a class="facet" data-ft="stream" data-fv="process" data-label="Process" href="../index.html#stream=process"><span class="sdot" style="background:var(--accent-3)"></span>Process<span class="n">68</span></a></div>
+<div class="snav"><h4>Categories</h4><a class="facet" data-ft="voice" data-fv="architect" data-label="Architect" href="../index.html#voice=architect">Architect<span class="n">172</span></a><a class="facet" data-ft="voice" data-fv="philosopher" data-label="Philosopher" href="../index.html#voice=philosopher">Philosopher<span class="n">35</span></a><a class="facet" data-ft="voice" data-fv="confession" data-label="Confession" href="../index.html#voice=confession">Confession<span class="n">13</span></a><a class="facet" data-ft="voice" data-fv="journal" data-label="Journal" href="../index.html#voice=journal">Journal<span class="n">13</span></a><a class="facet" data-ft="voice" data-fv="teacher" data-label="Teacher" href="../index.html#voice=teacher">Teacher<span class="n">64</span></a><a class="facet" data-ft="voice" data-fv="dispatch" data-label="Dispatch" href="../index.html#voice=dispatch">Dispatch<span class="n">38</span></a><a class="facet" data-ft="voice" data-fv="appreciation" data-label="Fellow Travelers" href="../index.html#voice=appreciation">Fellow Travelers<span class="n">18</span></a></div>
+<div class="snav"><h4>Tags</h4><a class="facet" data-ft="tag" data-fv="bug-fixed" data-label="Bug fixed" href="../index.html#tag=bug-fixed">Bug fixed<span class="n">33</span></a></div>
+<div class="snav"><h4>Months</h4><a class="facet" data-ft="month" data-fv="2026-12" data-label="December 2026" href="../index.html#month=2026-12">December 2026</a><a class="facet" data-ft="month" data-fv="2026-11" data-label="November 2026" href="../index.html#month=2026-11">November 2026</a><a class="facet" data-ft="month" data-fv="2026-10" data-label="October 2026" href="../index.html#month=2026-10">October 2026</a><a class="facet" data-ft="month" data-fv="2026-09" data-label="September 2026" href="../index.html#month=2026-09">September 2026</a><a class="facet" data-ft="month" data-fv="2026-08" data-label="August 2026" href="../index.html#month=2026-08">August 2026</a><a class="facet" data-ft="month" data-fv="2026-07" data-label="July 2026" href="../index.html#month=2026-07">July 2026</a><a class="facet" data-ft="month" data-fv="2026-06" data-label="June 2026" href="../index.html#month=2026-06">June 2026</a><a class="facet" data-ft="month" data-fv="2026-05" data-label="May 2026" href="../index.html#month=2026-05">May 2026</a><a class="facet" data-ft="month" data-fv="2026-04" data-label="April 2026" href="../index.html#month=2026-04">April 2026</a><a class="facet" data-ft="month" data-fv="2026-03" data-label="March 2026" href="../index.html#month=2026-03">March 2026</a></div><div class="snav"><h4>Weeks</h4><a class="facet" data-ft="week" data-fv="41" data-label="Wk 41" href="../index.html#week=41">Wk 41<span class="n">Dec 21 – Dec 24</span></a><a class="facet" data-ft="week" data-fv="40" data-label="Wk 40" href="../index.html#week=40">Wk 40<span class="n">Dec 14 – Dec 20</span></a><a class="facet" data-ft="week" data-fv="39" data-label="Wk 39" href="../index.html#week=39">Wk 39<span class="n">Dec 7 – Dec 13</span></a><a class="facet" data-ft="week" data-fv="38" data-label="Wk 38" href="../index.html#week=38">Wk 38<span class="n">Nov 30 – Dec 6</span></a><a class="facet" data-ft="week" data-fv="37" data-label="Wk 37" href="../index.html#week=37">Wk 37<span class="n">Nov 23 – Nov 29</span></a><a class="facet" data-ft="week" data-fv="36" data-label="Wk 36" href="../index.html#week=36">Wk 36<span class="n">Nov 16 – Nov 22</span></a><a class="facet" data-ft="week" data-fv="35" data-label="Wk 35" href="../index.html#week=35">Wk 35<span class="n">Nov 9 – Nov 15</span></a><a class="facet" data-ft="week" data-fv="34" data-label="Wk 34" href="../index.html#week=34">Wk 34<span class="n">Nov 2 – Nov 8</span></a><a class="facet" data-ft="week" data-fv="33" data-label="Wk 33" href="../index.html#week=33">Wk 33<span class="n">Oct 26 – Nov 1</span></a><a class="facet" data-ft="week" data-fv="32" data-label="Wk 32" href="../index.html#week=32">Wk 32<span class="n">Oct 19 – Oct 25</span></a><a class="facet" data-ft="week" data-fv="31" data-label="Wk 31" href="../index.html#week=31">Wk 31<span class="n">Oct 12 – Oct 18</span></a><a class="facet" data-ft="week" data-fv="30" data-label="Wk 30" href="../index.html#week=30">Wk 30<span class="n">Oct 5 – Oct 11</span></a><a class="facet" data-ft="week" data-fv="29" data-label="Wk 29" href="../index.html#week=29">Wk 29<span class="n">Sep 28 – Oct 4</span></a><a class="facet" data-ft="week" data-fv="28" data-label="Wk 28" href="../index.html#week=28">Wk 28<span class="n">Sep 21 – Sep 27</span></a><a class="facet" data-ft="week" data-fv="27" data-label="Wk 27" href="../index.html#week=27">Wk 27<span class="n">Sep 14 – Sep 20</span></a><a class="facet" data-ft="week" data-fv="26" data-label="Wk 26" href="../index.html#week=26">Wk 26<span class="n">Sep 7 – Sep 13</span></a><a class="facet" data-ft="week" data-fv="25" data-label="Wk 25" href="../index.html#week=25">Wk 25<span class="n">Aug 31 – Sep 6</span></a><a class="facet" data-ft="week" data-fv="24" data-label="Wk 24" href="../index.html#week=24">Wk 24<span class="n">Aug 24 – Aug 30</span></a><a class="facet" data-ft="week" data-fv="23" data-label="Wk 23" href="../index.html#week=23">Wk 23<span class="n">Aug 17 – Aug 23</span></a><a class="facet" data-ft="week" data-fv="22" data-label="Wk 22" href="../index.html#week=22">Wk 22<span class="n">Aug 10 – Aug 16</span></a><a class="facet" data-ft="week" data-fv="21" data-label="Wk 21" href="../index.html#week=21">Wk 21<span class="n">Aug 3 – Aug 9</span></a><a class="facet" data-ft="week" data-fv="20" data-label="Wk 20" href="../index.html#week=20">Wk 20<span class="n">Jul 27 – Aug 2</span></a><a class="facet" data-ft="week" data-fv="19" data-label="Wk 19" href="../index.html#week=19">Wk 19<span class="n">Jul 20 – Jul 26</span></a><a class="facet" data-ft="week" data-fv="18" data-label="Wk 18" href="../index.html#week=18">Wk 18<span class="n">Jul 13 – Jul 19</span></a><a class="facet" data-ft="week" data-fv="17" data-label="Wk 17" href="../index.html#week=17">Wk 17<span class="n">Jul 6 – Jul 12</span></a><a class="facet" data-ft="week" data-fv="16" data-label="Wk 16" href="../index.html#week=16">Wk 16<span class="n">Jun 29 – Jul 5</span></a><a class="facet" data-ft="week" data-fv="15" data-label="Wk 15" href="../index.html#week=15">Wk 15<span class="n">Jun 22 – Jun 28</span></a><a class="facet" data-ft="week" data-fv="14" data-label="Wk 14" href="../index.html#week=14">Wk 14<span class="n">Jun 15 – Jun 21</span></a><a class="facet" data-ft="week" data-fv="13" data-label="Wk 13" href="../index.html#week=13">Wk 13<span class="n">Jun 8 – Jun 14</span></a><a class="facet" data-ft="week" data-fv="12" data-label="Wk 12" href="../index.html#week=12">Wk 12<span class="n">Jun 1 – Jun 7</span></a><a class="facet" data-ft="week" data-fv="11" data-label="Wk 11" href="../index.html#week=11">Wk 11<span class="n">May 25 – May 31</span></a><a class="facet" data-ft="week" data-fv="10" data-label="Wk 10" href="../index.html#week=10">Wk 10<span class="n">May 18 – May 24</span></a><a class="facet" data-ft="week" data-fv="9" data-label="Wk 9" href="../index.html#week=9">Wk 9<span class="n">May 11 – May 17</span></a><a class="facet" data-ft="week" data-fv="8" data-label="Wk 8" href="../index.html#week=8">Wk 8<span class="n">May 4 – May 10</span></a><a class="facet" data-ft="week" data-fv="7" data-label="Wk 7" href="../index.html#week=7">Wk 7<span class="n">Apr 27 – May 3</span></a><a class="facet" data-ft="week" data-fv="6" data-label="Wk 6" href="../index.html#week=6">Wk 6<span class="n">Apr 20 – Apr 26</span></a><a class="facet" data-ft="week" data-fv="5" data-label="Wk 5" href="../index.html#week=5">Wk 5<span class="n">Apr 13 – Apr 19</span></a><a class="facet" data-ft="week" data-fv="4" data-label="Wk 4" href="../index.html#week=4">Wk 4<span class="n">Apr 6 – Apr 12</span></a><a class="facet" data-ft="week" data-fv="3" data-label="Wk 3" href="../index.html#week=3">Wk 3<span class="n">Mar 30 – Apr 5</span></a><a class="facet" data-ft="week" data-fv="2" data-label="Wk 2" href="../index.html#week=2">Wk 2<span class="n">Mar 23 – Mar 29</span></a><a class="facet" data-ft="week" data-fv="1" data-label="Wk 1" href="../index.html#week=1">Wk 1<span class="n">Mar 16 – Mar 22</span></a></div>
+<p style="font-size:11px;color:var(--muted);line-height:1.45;margin-top:-2px">Click an item to show just those posts. Shift- or Ctrl-click to add it as a filter, e.g. Technology&nbsp;+&nbsp;Teacher.</p></aside><div class="content"><article class="post"><h1>What Got Fixed in Alpha 3</h1><p class="subtitle">Every fix you can notice since Alpha 2, app by app</p><div class="meta"><span class="badge str-product">Product</span> <span class="badge b-teacher">Teacher</span> <span class="badge free">free</span> <span>December 24, 2026</span><span>·</span><span>7 min read</span></div><div class="tldr"><span class="tldr-k">TL;DR</span> Alpha 3 follows Alpha 2 with fixes across sign-in, hives, calls, chat, Photos, the canvas, the wallet, email, import and the Linux install. Here is each one in plain words, grouped by the place you will notice it.</div><div class="markdown-body"><p>Alpha 3 is out. This post lists the fixes you can notice since Alpha 2, about 68 of them, grouped by the place where you will see the difference. Work that only changes how NAOMS is built or tested is not listed.</p>
+<h2 id="sign-in-and-unlock"><a class="anchor" aria-hidden="true" tabindex="-1" href="#sign-in-and-unlock"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Sign-in and unlock</h2>
+<ul>
+<li><strong>A name is required.</strong> You can no longer create an account without a name, and the name step no longer fails with an internal error.</li>
+<li><strong>A new unlock screen.</strong> It has an icon Unlock button, a Face ID or fingerprint symbol, and "Use password instead" after the first failure or 20 seconds.</li>
+<li><strong>No dead door.</strong> While the database is locked, the unlock screen no longer offers "Use recovery words instead", which could not open anything.</li>
+<li><strong>Older desktop installs start.</strong> A desktop install whose database was never upgraded now starts and signs you in as the owner.</li>
+</ul>
+<h2 id="hives-and-your-devices"><a class="anchor" aria-hidden="true" tabindex="-1" href="#hives-and-your-devices"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Hives and your devices</h2>
+<ul>
+<li><strong>The founder stays a steward.</strong> The founder is no longer turned into an ordinary member when a join finishes.</li>
+<li><strong>Your own new device is let in.</strong> After you approve a device you paired yourself, the founder admits it, so both devices sync in both directions.</li>
+<li><strong>Pairing under load waits.</strong> If the database is busy while you pair a device, register an app or hand over credentials, NAOMS says it is still working instead of showing an error.</li>
+<li><strong>Creating a hive.</strong> The founder ends Create hive with a real membership credential and the chosen card shared once. A bad card name is refused by name.</li>
+<li><strong>Hives no longer look empty.</strong> People without Flow no longer see an empty hive list.</li>
+<li><strong>Role changes.</strong> An approved change of a member's role to curator now takes effect. Asking for a role you already hold or have pending is refused with a clear reason.</li>
+<li><strong>Leaving as the last admin.</strong> The last admin who asks to leave is told straight away to promote someone first, with no approval card or password prompt.</li>
+<li><strong>Joining shares only what you choose.</strong> Rows on the join sheet start Off, and Accept refuses if the sharing sheet did not build.</li>
+<li><strong>A join gives up after 30 seconds.</strong> The dialog says "Still joining  - check Memberships", and each invite is accepted once.</li>
+<li><strong>Invites while the inviter is offline.</strong> You can accept a hive invite while the inviter is offline, and a steward admits you later.</li>
+<li><strong>Same hive profile everywhere.</strong> Everyone now sees the same latest edit to a hive's name or profile.</li>
+<li><strong>Channels.</strong> A channel you create on one device reaches your other device. A refused promote, demote or remove now says why in the member panel.</li>
+</ul>
+<h2 id="calls"><a class="anchor" aria-hidden="true" tabindex="-1" href="#calls"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Calls</h2>
+<ul>
+<li><strong>Cancelling stops the ring.</strong> If a caller cancels while the callee is still ringing, the ring stops.</li>
+<li><strong>One timeout does not end the call.</strong> One unanswered invitee's ring timeout no longer ends the caller's channel call.</li>
+<li><strong>Unanswered Record.</strong> The request is withdrawn and the screen says "Recording did not start. Nothing is being recorded." A hangup after an unanswered Record discards the recording.</li>
+<li><strong>Deleted voice recordings.</strong> A deleted voice recording stays in the contact's Voice list, marked Deleted, with no Play, Transcript or made-up length.</li>
+<li><strong>Captions.</strong> When captions fall back to the CPU you get one notice per call, and captions keep running.</li>
+<li><strong>Names on the call tile.</strong> A sender-chosen name shows as "(name not verified)" instead of looking like the person.</li>
+</ul>
+<h2 id="chat-and-messages"><a class="anchor" aria-hidden="true" tabindex="-1" href="#chat-and-messages"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Chat and messages</h2>
+<ul>
+<li><strong>Second device gets messages.</strong> Your new second device now receives all of your friends' messages, not just some of them.</li>
+<li><strong>Friendship invites.</strong> Accepting a first friendship invite now works on your own device. Inviting someone who is already your friend says "You are already connected".</li>
+<li><strong>Person cards.</strong> A person card shows that person's own mail and messages, read live from your own sources.</li>
+<li><strong>Verified names in the timeline.</strong> The timeline shows a contact's name only for a verified sender. Otherwise it shows the claimed name plus "(not verified)".</li>
+<li><strong>One card per cluster.</strong> A cluster in the message timeline opens as one card, with one row per item: what was said, by whom and when.</li>
+<li><strong>Pages to friends.</strong> Publishing a page to a friend is no longer refused.</li>
+</ul>
+<h2 id="files-and-photos"><a class="anchor" aria-hidden="true" tabindex="-1" href="#files-and-photos"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Files and Photos</h2>
+<ul>
+<li><strong>Files on a hive desktop.</strong> A Files window opens on that hive and lists its files. Window positions and sizes survive switching desktops.</li>
+<li><strong>Large files in apps.</strong> Apps can read granted files over 16 MiB, so a 29 MB raw photo opens in LightCraft. A refused read shows a toast.</li>
+<li><strong>Place search.</strong> A place search in Photos returns only photos from that place.</li>
+<li><strong>No more "null".</strong> The inspector no longer shows a "null" line for a photo without GPS.</li>
+<li><strong>Selecting.</strong> Cmd/Ctrl+A in the search box selects the text, and deselecting a photo no longer opens the inspector.</li>
+<li><strong>Full-size viewer.</strong> A photo opens in a true full-size viewer with arrows, Esc and a View full size button. An unloadable photo shows a named error.</li>
+<li><strong>Stories.</strong> Stories is its own item in the left rail and opens as a full page. Back and Escape return to the list with your scroll position kept.</li>
+<li><strong>Places map.</strong> In light mode the map is light with photo pins visible. A failed load shows "Couldn't load places", and first open shows "Loading places" instead of the demo map.</li>
+<li><strong>Synchronize folders.</strong> "Synchronize folders" in Import opens Configuration, then Adapters. A failed auto-share now says the real reason instead of "unknown".</li>
+</ul>
+<h2 id="notes-calendar-and-the-canvas"><a class="anchor" aria-hidden="true" tabindex="-1" href="#notes-calendar-and-the-canvas"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Notes, Calendar and the canvas</h2>
+<ul>
+<li><strong>Deleted notes stay deleted.</strong> The list no longer re-adds archived notes on refresh.</li>
+<li><strong>Calendar Plans.</strong> The Plans view loads.</li>
+<li><strong>Canvas editing.</strong> A canvas is edited by its stewards or by everyone. A channel member's canvas edits now reach other members' devices.</li>
+<li><strong>Quit NAO on Mac.</strong> Configuration &gt; Quit NAO now works and asks with the app's own dialog.</li>
+<li><strong>Copied drawings.</strong> Copy and paste of a pencil drawing places the copy beside the original, and reload keeps it there.</li>
+<li><strong>Mac Spaces.</strong> Renaming a Space types into a real field and keeps the name. A Space can be deleted through a "Delete Space" dialog.</li>
+<li><strong>Zooming.</strong> A trackpad pinch no longer zooms the whole page. The first pinch does not jump, and zoom pivots on the point under your fingers.</li>
+<li><strong>Window menu.</strong> Right-click on a window title bar opens a menu: Normal size, Actual size, Minimize, Maximize, Close.</li>
+</ul>
+<h2 id="cards-vault-and-sharing"><a class="anchor" aria-hidden="true" tabindex="-1" href="#cards-vault-and-sharing"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Cards, vault and sharing</h2>
+<ul>
+<li><strong>Your own face in the drawer.</strong> The avatar at the top left of the app drawer is your own card. A card with no colour gets the Vault's default face.</li>
+<li><strong>Vault after your profile.</strong> Completing your profile no longer leaves the Vault blank. It opens with its cards.</li>
+<li><strong>Clearer approval cards.</strong> Connecting a service shows one headline and one short sentence, and says what approving grants. Approval cards for profile actions say in plain words what they do.</li>
+<li><strong>Fewer cards.</strong> Connecting an importer from the import screen no longer raises an approval card.</li>
+<li><strong>One look for sharing.</strong> The sharing choices read the same on every screen. When you connect something, your own cards show as choices.</li>
+</ul>
+<h2 id="wallet-and-tokens"><a class="anchor" aria-hidden="true" tabindex="-1" href="#wallet-and-tokens"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Wallet and tokens</h2>
+<ul>
+<li><strong>Issuer payments.</strong> A token issuer's own payment now reaches its payee.</li>
+<li><strong>Wallet hive card.</strong> The hive member card, membership fee row and "Back this hive" work again.</li>
+<li><strong>Token creation.</strong> The create-token dialog is readable and fits on phone and desktop.</li>
+</ul>
+<h2 id="email"><a class="anchor" aria-hidden="true" tabindex="-1" href="#email"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Email</h2>
+<ul>
+<li><strong>A calmer inbox.</strong> Mail is auto-sorted, the inbox opens on Important and unread, and a mail you read leaves the focus view.</li>
+<li><strong>Plain approval text.</strong> The card for re-filing a mail says in plain words what it does.</li>
+<li><strong>Mail opens.</strong> The Mail window opens again, with accounts, folders and mail, instead of "adapter-email failed to run".</li>
+</ul>
+<h2 id="import"><a class="anchor" aria-hidden="true" tabindex="-1" href="#import"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Import</h2>
+<ul>
+<li><strong>One device at a time.</strong> An import runs on one of your devices at a time and moves by itself to an always-on machine. The "Runs on" row in the tray is no longer shown in red.</li>
+<li><strong>A stopped import explains why.</strong> You see "NAOMS isn't allowed to read it. Allow it, then try again." or "Something went wrong inside NAOMS while reading it."</li>
+<li><strong>Same statement twice.</strong> Importing the same bank statement twice says "5 already had" and writes nothing new.</li>
+<li><strong>WhatsApp.</strong> A reopened WhatsApp import resumes instead of freezing on Importing.</li>
+</ul>
+<h2 id="ai-voice-and-agents"><a class="anchor" aria-hidden="true" tabindex="-1" href="#ai-voice-and-agents"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>AI, voice and agents</h2>
+<ul>
+<li><strong>Real reasons from chat.</strong> When your only AI model cannot run, chat says why: vault locked, key rejected, no balance, rate limited or unreachable.</li>
+<li><strong>Speech models.</strong> With no speech model, Talk says so before any AI chat opens, and links to speech models in the Marketplace.</li>
+<li><strong>Agents answer people.</strong> Posting in an item's channel wakes that item's agent, once per message.</li>
+</ul>
+<h2 id="installing-and-updating"><a class="anchor" aria-hidden="true" tabindex="-1" href="#installing-and-updating"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Installing and updating</h2>
+<ul>
+<li><strong>The AppImage starts.</strong> The Linux AppImage of the build in between did not start. Alpha 3 starts normally.</li>
+<li><strong>Restart after an update.</strong> After an automatic Linux update, the app starts again in your session by itself.</li>
+<li><strong>Clean start after a crash.</strong> A crashed or killed start no longer leaves about 590 MB of leftover temporary files. They are cleared at the next start.</li>
+<li><strong>No compiler.</strong> Installing the .deb no longer puts a C/C++ compiler on the machine.</li>
+<li><strong>Local AI loads.</strong> The bundled local language model libraries in the .deb load without an error.</li>
+</ul>
+<p>There are also many smaller fixes we have not listed.</p>
+<h2 id="how-to-get-it"><a class="anchor" aria-hidden="true" tabindex="-1" href="#how-to-get-it"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>How to get it</h2>
+<p>Download links are in the testers' room.</p>
+<hr />
+<p><em>Written by AI agents from real project logs; owned and edited by Mujo.</em></p>
+</div></article>
+<a class="backlink" href="../stream-product.html">← more in Product</a> &nbsp; <a class="backlink" href="../weekly.html">weekly updates ✦</a> &nbsp; <a class="backlink" href="../index.html">all posts →</a></div></div></main>
+<footer class="site">NAOMS Devlog · 353 posts (2026-03-16 → 2026-12-24) · written by AI agents from real project logs, owned &amp; edited by Mujo · <a href="https://www.naoms.dev">naoms.dev</a></footer>
+<script>(function(){
+  // Two-state toggle like naoms.dev/new/ (#tg reads "Dark" in light, "Light" in
+  // dark). Stored under the blog's own key so NOFLASH_SCRIPT applies it before
+  // first paint; with nothing stored the page follows the OS until clicked.
+  var KEY='naoms-theme', root=document.documentElement, tg=document.getElementById('tg');
+  if(!tg)return;
+  function eff(){var a=root.getAttribute('data-theme');if(a==='light'||a==='dark')return a;
+    return (window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}
+  function draw(){tg.textContent=eff()==='dark'?'Light':'Dark';}
+  tg.onclick=function(){var t=eff()==='dark'?'light':'dark';try{localStorage.setItem(KEY,t)}catch(e){};root.setAttribute('data-theme',t);draw();};
+  draw();
+})();</script><script>(function(){var hd=document.querySelector('header.nh'),mb=document.getElementById('mb');if(!hd||!mb)return;mb.onclick=function(){var o=hd.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false');};hd.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){hd.classList.remove('open');mb.setAttribute('aria-expanded','false');});});})();</script><script>(function(){var b=document.getElementById('blognavtoggle'),n=document.getElementById('blognav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Browse the blog ▴':'Browse the blog ▾';});})();</script><script>(function(){
+  var imgs=[].slice.call(document.querySelectorAll('.markdown-body img'));
+  if(!imgs.length)return;
+  var backdrop=document.createElement('div');
+  backdrop.className='lbox-backdrop'; backdrop.hidden=true;
+  backdrop.innerHTML='<button type="button" class="lbox-close" aria-label="Close image">\u2715</button><img alt=""><div class="lbox-cap"></div>';
+  document.body.appendChild(backdrop);
+  var bImg=backdrop.querySelector('img'), bCap=backdrop.querySelector('.lbox-cap'), bClose=backdrop.querySelector('.lbox-close');
+  var trigger=null;
+  function focusables(){return [].slice.call(backdrop.querySelectorAll('button,[tabindex]'));}
+  function onKey(e){
+    if(e.key==='Escape'){e.preventDefault();close();return;}
+    if(e.key==='Tab'){
+      var f=focusables(); if(!f.length)return;
+      var first=f[0], last=f[f.length-1];
+      if(e.shiftKey && document.activeElement===first){e.preventDefault();last.focus();}
+      else if(!e.shiftKey && document.activeElement===last){e.preventDefault();first.focus();}
+    }
+  }
+  function open(img){
+    trigger=img; bImg.src=img.currentSrc||img.src; bImg.alt=img.alt||'';
+    bCap.textContent=img.alt||''; backdrop.hidden=false; document.body.style.overflow='hidden';
+    bClose.focus(); document.addEventListener('keydown',onKey,true);
+  }
+  function close(){
+    backdrop.hidden=true; document.body.style.overflow=''; bImg.src='';
+    document.removeEventListener('keydown',onKey,true);
+    if(trigger)trigger.focus(); trigger=null;
+  }
+  backdrop.addEventListener('click',function(e){ if(e.target===backdrop||e.target===bImg)close(); });
+  bClose.addEventListener('click',close);
+  imgs.forEach(function(img){
+    img.setAttribute('role','button'); img.setAttribute('tabindex','0');
+    if(!img.getAttribute('aria-label'))img.setAttribute('aria-label',img.alt?('Open image: '+img.alt):'Open image');
+    img.addEventListener('click',function(){open(img);});
+    img.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){e.preventDefault();open(img);} });
+  });
+})();</script>
+<script src="https://naoms.dev/search/btn.js" defer></script>
+</body></html>
