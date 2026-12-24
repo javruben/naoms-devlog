@@ -1,12 +1,5 @@
 [
  {
-  "url": "https://blog.naoms.dev/posts/2026-12-24-what-got-fixed-in-alpha-3.html",
-  "title": "What Got Fixed in Alpha 3",
-  "date": "2026-12-24",
-  "stream": "product",
-  "summary": "Alpha 3 follows Alpha 2 with fixes across sign-in, hives, calls, chat, Photos, the canvas, the wallet, email, import and the Linux install. Here is each one in plain words, grouped by the place you will notice it."
- },
- {
   "url": "https://blog.naoms.dev/posts/2026-12-19-dispatch-week-38.html",
   "title": "Week 38 — NAOMS Engineering Update",
   "date": "2026-12-19",
