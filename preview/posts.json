@@ -1,10 +1,10 @@
 [
  {
   "url": "https://blog.naoms.dev/posts/2026-12-25-how-a-hive-holds-money-together.html",
-  "title": "How a Hive Holds Money Together",
+  "title": "Treasurers: How a Hive Holds Money Together",
   "date": "2026-12-25",
   "stream": "product",
-  "summary": "A group's money should never depend on one person's key. This is how NAOMS lets a hive keep a shared treasury in a Safe on Ethereum or in a Bitcoin multisig, signed by its own members under its own rules. It is built and tested on test networks; it is not switched on in the alpha, and no real money is held."
+  "summary": "A group's money should never depend on one person's key. In NAOMS a hive chooses treasurers by a group vote, each treasurer signs with their own key, and the hive's Safe on Ethereum only moves money when enough treasurers agree."
  },
  {
   "url": "https://blog.naoms.dev/posts/2026-12-23-fewer-cards-plainer-words.html",
