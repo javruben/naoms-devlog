@@ -4,14 +4,14 @@
   "title": "Fewer Cards, Plainer Words",
   "date": "2026-12-23",
   "stream": "product",
-  "summary": "The card for signing in to an import service now says in one sentence what approving allows, and NAOMS no longer asks you to approve things you just did yourself. Mail sorts itself and opens on what matters. The drawer shows your own card, and the sharing screens look the same."
+  "summary": "Approval cards now say in one sentence what approving allows, and NAOMS no longer asks you to approve things you just did yourself. Mail sorts itself and opens on what matters. The drawer shows your own card, and the sharing screens all look the same."
  },
  {
   "url": "https://blog.naoms.dev/posts/2026-12-22-names-you-can-trust.html",
   "title": "Names You Can Trust",
   "date": "2026-12-22",
   "stream": "product",
-  "summary": "The timeline and Recall now show a contact's name only for a sender NAOMS can verify. Everything else shows who it claims to be from, marked as not verified. And a person's card now shows that person's mail and messages that you have already brought into NAOMS."
+  "summary": "The timeline and Recall now show a contact's name only for a sender NAOMS can verify. Everything else shows the name the sender claimed, marked as not verified. And a person's card now shows their own mail and messages, read live from your accounts."
  },
  {
   "url": "https://blog.naoms.dev/posts/2026-12-17-alpha-2-what-our-testers-found-and-we-fixed.html",
