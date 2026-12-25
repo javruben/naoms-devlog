@@ -1,5 +1,19 @@
 [
  {
+  "url": "https://blog.naoms.dev/posts/2026-12-25-a-hives-safe-on-ethereum.html",
+  "title": "A Hive's Safe on Ethereum",
+  "date": "2026-12-25",
+  "stream": "product",
+  "summary": "A hive's treasury in NAOMS is a Safe: a shared account on Ethereum whose owners are the hive's treasurers. NAOMS sets it up, checks the network instead of trusting itself, and refuses setups that could lock a group's money for good. It runs on test networks; no real money is held yet."
+ },
+ {
+  "url": "https://blog.naoms.dev/posts/2026-12-25-treasurers-who-signs-for-a-hives-money.html",
+  "title": "Treasurers: Who Signs for a Hive's Money",
+  "date": "2026-12-25",
+  "stream": "product",
+  "summary": "In a hive, money does not depend on one person's key. The hive chooses treasurers by a group vote, each treasurer signs with a key that lives only on their own device, and the role, not membership, decides who can sign for the group."
+ },
+ {
   "url": "https://blog.naoms.dev/posts/2026-12-23-fewer-cards-plainer-words.html",
   "title": "Fewer Cards, Plainer Words",
   "date": "2026-12-23",
