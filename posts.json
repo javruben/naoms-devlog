@@ -35,6 +35,13 @@
   "summary": "Version 0.5.23192 is out today for Mac and Linux. It fixes 33 bugs our testers reported. Testers reinstall by hand."
  },
  {
+  "url": "https://blog.naoms.dev/posts/2026-12-16-tutorial-permissions-in-a-hive.html",
+  "title": "Permissions in a Hive: Roles, Credentials and Governance",
+  "date": "2026-12-16",
+  "stream": "product",
+  "summary": "A step-by-step walk through a hive's settings: see who holds which role, grant a credential, confirm or revoke it, and change how the group decides."
+ },
+ {
   "url": "https://blog.naoms.dev/posts/2026-12-12-dispatch-week-37.html",
   "title": "Week 37 — NAOMS Engineering Update",
   "date": "2026-12-12",
