@@ -31,7 +31,7 @@
 <li><strong>A join gives up after 30 seconds.</strong> The dialog says "Still joining  - check Memberships", and each invite is accepted once.</li>
 <li><strong>Invites while the inviter is offline.</strong> You can accept a hive invite while the inviter is offline, and a steward admits you later.</li>
 <li><strong>Same hive profile everywhere.</strong> Everyone now sees the same latest edit to a hive's name or profile.</li>
-<li><strong>Channels.</strong> A channel you create on one device reaches your other device. A refused promote, demote or remove now says why in the member panel.</li>
+<li><strong>Channel roles.</strong> A refused promote, demote or remove now says why in the member panel.</li>
 <li><strong>Changing hive rules.</strong> A hive founder can change the hive's rules again. A voting hive refuses a change when its voting model is unknown or missing.</li>
 <li><strong>A leaving member cannot appear as steward.</strong> A plain member's notice of leaving can no longer make them show as a steward.</li>
 <li><strong>Removing a channel role.</strong> A steward can remove a role in a hive channel without getting an error.</li>
@@ -162,12 +162,18 @@
 <li><strong>Light search highlight.</strong> In light mode, the top search result uses a readable colour.</li>
 <li><strong>New install works at once.</strong> A new install saves your first notes and canvas links without a restart.</li>
 <li><strong>Publishing from the command line.</strong> <code>naoms publish</code> now waits for you to confirm in the app instead of failing.</li>
-<li><strong>Apps come back after an update.</strong> An app that was refused before an update comes back after the next start.</li>
 <li><strong>Honest disk space.</strong> A refused install no longer leaves a full copy behind. A full disk says so, and the space check before an install is honest.</li>
 </ul>
 <p>There are also many smaller fixes we have not listed.</p>
+<h2 id="known-limits"><a class="anchor" aria-hidden="true" tabindex="-1" href="#known-limits"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Known limits</h2>
+<ul>
+<li>In hives, new posts can take a while to show up for the others. In a hive with three or more people, members do not see each other's posts yet. This covers contributions, hive files and events.</li>
+<li>Add a third device only after we tell you it works.</li>
+<li>Create channels on your first device for now.</li>
+</ul>
 <h2 id="how-to-get-it"><a class="anchor" aria-hidden="true" tabindex="-1" href="#how-to-get-it"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>How to get it</h2>
-<p>Alpha 3 is version 0.5.24552. It starts on a new network, so your Alpha 2 identity, hives and data do not carry over. Install Alpha 3, set it up as a new identity, then ask in the testers' room for an invite. <strong>[One step still to be confirmed: whether to remove the Alpha 2 data first.]</strong></p>
+<p>Alpha 3 is version 0.5.24552. It starts on a new network, so your Alpha 2 identity, hives and data do not carry over. Install Alpha 3, set it up as a new identity, then ask in the testers' room for an invite.</p>
+<p>Before you install the new version: quit NAOMS. Then rename the folder named NAOMS (Mac: in your Library, Application Support; Linux: the hidden folder .naoms in your home) to NAOMS-old. Do not delete it. Then install and set up as new. Your old test data stays in NAOMS-old; nothing from it is needed for this test.</p>
 <p>Updates inside the app are not switched on yet. To move to a later alpha, download and install it again.</p>
 <p>Sign in with your tester login to download it: <a href="https://builds.naoms.dev/macos.html" rel="noopener noreferrer">Mac</a> or <a href="https://builds.naoms.dev/linux.html" rel="noopener noreferrer">Linux</a> (.deb or AppImage).</p>
 <hr />
