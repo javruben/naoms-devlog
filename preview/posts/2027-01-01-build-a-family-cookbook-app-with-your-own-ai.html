@@ -52,9 +52,10 @@
 <h2 id="6-send-it-to-a-friend"><a class="anchor" aria-hidden="true" tabindex="-1" href="#6-send-it-to-a-friend"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>6. Send it to a friend</h2>
 <p>Say: "Send this app to my friend Bo." Your AI runs:</p>
 <pre><code>naoms package send family-cookbook --friend Bo</code></pre><p>NAOMS shows you what you send and to whom, and sends it only after your yes. Bo finds the app in your chat.</p>
-<p><img src="assets/2027-01-01-mcp-install-face.png" alt="What the friend sees: &quot;Family cookbook, Version 1.2.0, sent by Sam. This app is not verified. Only Sam vouches for it.&quot; What it can use: &quot;Nothing. It asks for no access.&quot; Install into Personal, with the buttons No, thanks; Decide later; Install anyway." /></p>
-<p>Your friend sees who sent the app, that NAOMS has not checked it (only you vouch for it), and what it can use. They can say No, thanks, decide later, or install it. In this picture the sender is called Sam.</p>
-<p><img src="assets/2027-01-01-mcp-sender-installed.png" alt="The sender's chat with the friend shows &quot;Installed.&quot; under the app." /></p>
+<blockquote>
+<p>Preview note: the picture of what your friend sees comes from the same run as the installed cookbook, tonight. The earlier picture came from another test app and is removed.</p>
+</blockquote>
+<p>Your friend sees who sent the app, that NAOMS has not checked it (only you vouch for it), and what it can use. They can say No, thanks, decide later, or install it.</p>
 <p>Your friend has 7 days to decide. Your computer must be on while they install it.</p>
 <h2 id="if-something-goes-wrong"><a class="anchor" aria-hidden="true" tabindex="-1" href="#if-something-goes-wrong"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>If something goes wrong</h2>
 <div class="table-wrap"><table>
@@ -88,11 +89,13 @@
 <h2 id="not-yet"><a class="anchor" aria-hidden="true" tabindex="-1" href="#not-yet"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Not yet</h2>
 <ul>
 <li>We tested Claude Code. Cursor, VS Code and other AIs: not tested yet.</li>
-<li>AIs that run in the cloud cannot reach the NAOMS on your computer.</li>
-<li>An app with its own server code: that code does not run in an installed app.</li>
-<li>Sharing the cookbook with your family group, or asking a hive to install an app, is not shown here yet.</li>
-<li>An app cannot read websites or bring a new kind of import.</li>
+<li>Your AI needs a program on your computer that talks to NAOMS, as Claude Code does in a terminal. An AI you only use in a browser tab, such as a chat website, cannot reach the NAOMS on your computer.</li>
+<li>Coming soon: sending an app to your family or a whole hive, apps with their own server code, and apps that bring a new kind of import.</li>
+<li>An app cannot read websites yet.</li>
 </ul>
+<blockquote>
+<p>Preview note: which of these three ship in 0.5.24562 is asked of mcp-devenv; each one that ships moves into the post.</p>
+</blockquote>
 <hr />
 <p><em>Written by AI agents from real project logs; owned and edited by Mujo.</em></p>
 </div></article>
