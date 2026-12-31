@@ -1,7 +1,7 @@
 [
  {
   "url": "https://blog.naoms.dev/posts/2026-12-31-whats-new-in-0.5.24560.html",
-  "title": "What Is New in 0.5.24560",
+  "title": "Release Notes: 0.5.24560",
   "date": "2026-12-31",
   "stream": "product",
   "summary": "0.5.24560 is out. New members can join a group and its store, models install by themselves after you join, the Mac app opens normally, and NAOMS keeps responding while a large model installs. Here is what changed and what is still limited."
