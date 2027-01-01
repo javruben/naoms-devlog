@@ -1,5 +1,12 @@
 [
  {
+  "url": "https://blog.naoms.dev/posts/2027-01-01-build-a-family-cookbook-app-with-your-own-ai.html",
+  "title": "Build a Family Cookbook App with Your Own AI",
+  "date": "2027-01-01",
+  "stream": "product",
+  "summary": "Connect the AI you already use to NAOMS, say what you want, and watch it build a family cookbook you can try, keep and fill with recipes you already have. NAOMS asks you before anything counts."
+ },
+ {
   "url": "https://blog.naoms.dev/posts/2026-12-31-whats-new-in-0.5.24560.html",
   "title": "Release Notes: 0.5.24560",
   "date": "2026-12-31",
