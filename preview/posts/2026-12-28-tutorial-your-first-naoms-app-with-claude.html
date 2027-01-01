@@ -46,22 +46,15 @@ naoms-desktop</code></pre><p>Your data lives in <code>~/.naoms</code>.</p>
 
 <h2 id="step-5-scaffold-a-hello-world-package"><a class="anchor" aria-hidden="true" tabindex="-1" href="#step-5-scaffold-a-hello-world-package"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Step 5: Scaffold a hello world package</h2>
 <p>Ask Claude to do it, or type it yourself:</p>
-<pre><code>naoms package init --name hello-world --type feature --ui</code></pre><p><code>--ui</code> gives the package a window. When we ran the command, it printed the files it made and what to do next:</p>
-<pre><code>  Creating hello-world/ ...
-    ├── manifest.ts
-    ├── ui/
-    │   └── hello-world-tab.js
-    ├── tests/
-    ...
-  Next steps:
+<pre><code>naoms package init --name hello-world --type feature --ui</code></pre><p><code>--ui</code> gives the package a window. The command prints the files it made and what to do next. Among them, <code>tests/</code> has one file, <code>hello-world.test.ts</code>, and the next steps are:</p>
+<pre><code>  Next steps:
     cd hello-world
     naoms package manifest validate
     naoms test run tests/
-    naoms package publish --dir "$PWD"
-    naoms package install hello-world 0.1.0</code></pre><p>Every package has one required file, <code>manifest.ts</code>. It declares what the package reads and writes and which permissions it needs. The command also says what a clean check proves: that the package type-checks, not that it runs. To run, a package needs NAOMS itself.</p>
-<h2 id="step-6-make-it-say-hello"><a class="anchor" aria-hidden="true" tabindex="-1" href="#step-6-make-it-say-hello"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Step 6: Make it say hello</h2>
-<p>Open <code>hello-world/ui/hello-world-tab.js</code>. Its <code>activate()</code> function lists the package's items. Replace what is inside it with one line:</p>
-<div class="highlight highlight-source-js notranslate"><pre><span class="token keyword">this</span><span class="token punctuation">.</span>container<span class="token punctuation">.</span>textContent <span class="token operator">=</span> <span class="token string">"Hello, world"</span><span class="token punctuation">;</span></pre></div><p>Then check your package:</p>
+    naoms package publish
+    naoms package install hello-world 0.1.0</code></pre><p>Every package has one required file, <code>manifest.ts</code>. It declares what the package reads and writes and which permissions it needs. The new app is not empty: it has a field, an <strong>Add</strong> button and a list, and it saves what you add.</p>
+<h2 id="step-6-check-it"><a class="anchor" aria-hidden="true" tabindex="-1" href="#step-6-check-it"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Step 6: Check it</h2>
+<p>Go into the package and check it:</p>
 <pre><code>cd hello-world
 naoms package manifest validate</code></pre><p>On our run it answered:</p>
 <pre><code>  ✓ Required fields present
@@ -71,22 +64,24 @@ naoms package manifest validate</code></pre><p>On our run it answered:</p>
   ✓ Version format valid
 
   Manifest valid ✓</code></pre><p>Then run its test:</p>
-<pre><code>naoms test run tests/</code></pre><p>The new package comes with one test, which checks that the manifest names your tab. NAOMS runs it with its own copy of Deno, so you do not need to install Deno. Publishing runs the same test, and refuses by name if it cannot run it.</p>
-<h2 id="step-7-publish-it-to-yourself"><a class="anchor" aria-hidden="true" tabindex="-1" href="#step-7-publish-it-to-yourself"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Step 7: Publish it to yourself</h2>
-<p>Publishing signs your package with your identity. Publish it for yourself, without naming a hive:</p>
-<pre><code>naoms package publish --dir "$PWD"</code></pre><p>NAOMS runs your package's tests and asks you to approve. It then prints the package name and version.</p>
+<pre><code>naoms test run tests/</code></pre><p>The new package comes with one test, <code>tests/hello-world.test.ts</code>. NAOMS runs it with its own copy of Deno, so you do not need to install Deno. Publishing runs the same test, and refuses by name if it cannot run it.</p>
+<h2 id="step-7-publish-it-to-yourself-and-install-it"><a class="anchor" aria-hidden="true" tabindex="-1" href="#step-7-publish-it-to-yourself-and-install-it"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Step 7: Publish it to yourself and install it</h2>
+<p>Publishing signs your package with your identity. You can do publish and install in one command:</p>
+<pre><code>naoms package run --dir "$PWD"</code></pre><p>It runs the tests, publishes the package to yourself and installs it. NAOMS asks you two questions on the way: whether to publish, and whether to install. The install card shows what the package may do.</p>
+<p>Or do it in two steps:</p>
+<pre><code>naoms package publish
+naoms package install hello-world 0.1.0</code></pre>
 
 
-<h2 id="step-8-install-it-and-open-it"><a class="anchor" aria-hidden="true" tabindex="-1" href="#step-8-install-it-and-open-it"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Step 8: Install it and open it</h2>
-<pre><code>naoms package install hello-world 0.1.0</code></pre><p>The command says an install card is waiting in NAOMS, and waits while you look at it. The card shows what the package may do. Approve it, and the command prints the result. Your app now appears among your apps. Open it, and it says "Hello, world".</p>
-
+<h2 id="step-8-open-it"><a class="anchor" aria-hidden="true" tabindex="-1" href="#step-8-open-it"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Step 8: Open it</h2>
+<p>Your app now appears among your apps. Open it. The first time, it asks to read its own records: say yes, because that is where it keeps what you add. Then type "Hello, world" in the field and press <strong>Add</strong>. It shows up in the list, and it is still there when you open the app again.</p>
 
 
 <h2 id="step-9-change-it-update-it-remove-it"><a class="anchor" aria-hidden="true" tabindex="-1" href="#step-9-change-it-update-it-remove-it"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Step 9: Change it, update it, remove it</h2>
-<p>Change the text, raise the version in <code>manifest.ts</code> to 0.1.1, then publish and install again. NAOMS updates your app in place.</p>
+<p>Open <code>hello-world/ui/hello-world-tab.js</code> and change one visible word: make the <strong>Add</strong> button say <strong>Say hello</strong> (find <code>"Add"</code> and write <code>"Say hello"</code>). Or ask Claude to do it. Raise the version in <code>manifest.ts</code> to 0.1.1, then publish and install again. NAOMS updates your app in place, and your entries stay.</p>
 <p>To remove it:</p>
 <pre><code>naoms package uninstall hello-world</code></pre><h2 id="share-it-with-others"><a class="anchor" aria-hidden="true" tabindex="-1" href="#share-it-with-others"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Share it with others</h2>
-<p>Publishing for yourself is enough to run your own app. To share a package with a hive, publish it with <code>--target-hive &lt;hive&gt;</code>. Each member says yes for themselves; stewards must approve too if the package has no screen, or if the hive turned "Allow all apps" off. To try this alone, make a hive where you are the only member. There you may countersign your own package for testing. That countersign counts only on your own devices, and NAOMS marks it "Self-checked by the publisher", never "Checked by NAOMS".</p>
+<p>Publishing for yourself is enough to run your own app. To share a package with a hive, publish it with <code>--target-hive &lt;hive&gt;</code>. Each member says yes for themselves; stewards must approve too if the package has no screen, or if the hive turned "Allow all apps" off.</p>
 
 
 <hr />
