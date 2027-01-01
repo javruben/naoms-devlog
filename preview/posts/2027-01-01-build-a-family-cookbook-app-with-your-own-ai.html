@@ -46,7 +46,7 @@
 <p>Already have your recipes in a file? Say so in your first sentence. In another run we added "I already have recipes, so I want to bring them in from a file." The draft then came with an <strong>Import file</strong> button next to <strong>+ Add recipe</strong>.</p>
 <p><img src="assets/2027-01-01-mcp-draft-import.png" alt="Right: the draft Family cookbook with the buttons Import file and + Add recipe, a search field, and drawn recipes: Apple pie, Cherry cake, Chocolate cookies and Farmhouse bread. At the top: &quot;Made-up data. Nothing is installed.&quot; and Stop this draft. Left: Claude Code writing the app's tests." /></p>
 <h2 id="5-keep-it"><a class="anchor" aria-hidden="true" tabindex="-1" href="#5-keep-it"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>5. Keep it</h2>
-<p>When the app does what you wanted, tell your AI. After your yes, it runs <code>naoms package run</code>: that tests the app, publishes it to you and installs it. NAOMS asks you on a card before it installs, and checks that it is you.</p>
+<p>When you like it, tell your AI. It runs <code>naoms package run</code>: that tests the app, publishes it to yourself and installs it in your own NAOMS. Two questions come, one to publish and one to install, and you answer both. Your AI cannot answer them for you. A new version of your app asks you again.</p>
 <p><img src="assets/2027-01-01-mcp-install-card.png" alt="The NAOMS Approvals panel asks to install family-cookbook, version 0.1.0, in your personal space, with what it may do: view and create its own cookbook records. Deny and Approve." /></p>
 <p>To open the app, press <strong>+</strong> at the bottom of NAOMS, type its name and choose it. The first time, the app asks to read its own records: answer that question first.</p>
 <p><img src="assets/2027-01-01-mcp-installed.png" alt="The installed Family cookbook in its own window: a search field, Import file, + Add recipe, and a big drawing of a cherry cake as the first recipe." /></p>
@@ -76,13 +76,15 @@
 </tbody></table></div>
 <h2 id="not-yet"><a class="anchor" aria-hidden="true" tabindex="-1" href="#not-yet"><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Not yet</h2>
 <ul>
-<li>We tested Claude Code. Cursor, VS Code and other AIs: not tested yet.</li>
+<li>We tested Claude Code on Linux. A Mac, Cursor, VS Code and other AIs: not tested yet.</li>
 <li>Your AI needs a program on your computer that talks to NAOMS, as Claude Code does in a terminal. An AI you only use in a browser tab, such as a chat website, cannot reach the NAOMS on your computer.</li>
-<li>Coming soon: sending an app to a friend or a whole hive, and apps with their own server code.</li>
+<li>In a hive, a steward can bring in their own app; a plain member cannot yet. Each member says yes for themselves, and stewards approve too if the app has no screen or the hive turned "Allow all apps" off. An update offered in a hive cannot be taken yet.</li>
+<li>Everybody who uses your app needs NAOMS 0.5.24562.</li>
+<li>Coming soon: sending an app to a friend, and apps with their own server code.</li>
 <li>An app cannot read websites yet, and cannot add an entry to NAOMS's own import screen.</li>
 </ul>
 <blockquote>
-<p>Preview note: keeping and importing are in the 0.5.24562 cut (02:31Z); the build is not given the go yet. Sending to a friend or a hive stays in Coming soon until mcp-devenv confirms it for this version.</p>
+<p>Preview note: wording from mcp-devenv 024341Z, valid once 0.5.24562 is LIVE (target 08:00Z). If the release stops, the safe text returns.</p>
 </blockquote>
 <hr />
 <p><em>Written by AI agents from real project logs; owned and edited by Mujo.</em></p>
